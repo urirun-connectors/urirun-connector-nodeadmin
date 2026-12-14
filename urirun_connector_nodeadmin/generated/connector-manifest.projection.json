@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:80510ba2a3afd0ab5f58b77b5134b72bc89b590f491b2f86faf93c3eed67be2c",
+      "effects": [
+        "read"
+      ],
+      "id": "nodeadmin",
+      "name": "node admin (fleet backend)",
+      "source_id": "CONNECTOR_MANIFEST",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_nodeadmin/connector.manifest.json",
+      "uri": "connector://nodeadmin"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_MANIFEST_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_nodeadmin/connector.registry.policy",
+  "spec_sha256": "sha256:ad36d432adfce067298b01fbe1088acd449195952b60a9074d6cde47853e69e9",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
